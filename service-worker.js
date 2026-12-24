@@ -4,7 +4,7 @@ const APP_FILES = [
 "./",
 "./index.html",
 "./style.css?v=15",
-"./script.js?v=14",
+"./script.js?v=15",
 "./manifest.json",
 "./Icon-192.png",
 "./Icon-512.png"
