@@ -1636,7 +1636,9 @@ const categoryMap = {
 
     betting: "Betting",
 
-    other: "Other"
+    other: "Other",
+
+    utilities: "utilities"
 
 };
 
