@@ -1638,7 +1638,7 @@ const categoryMap = {
 
     other: "Other",
 
-    utilities: "utilities"
+    utilities: "Utilities"
 
 };
 
